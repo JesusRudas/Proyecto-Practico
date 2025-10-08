@@ -1,0 +1,131 @@
+.final-exam-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #444;
+}
+
+.exam-title {
+  text-align: center;
+  color: #004aad;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.exam-subtitle {
+  text-align: center;
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.exam-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.exam-question-card {
+  background-color: #f7f9fc;
+  border-left: 5px solid #004aad;
+  border-radius: 8px;
+  padding: 1.2rem;
+  color: #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exam-question-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.exam-question {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.exam-options {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.exam-option {
+  margin-bottom: 0.6rem;
+}
+
+.exam-option label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #444;
+  cursor: pointer;
+}
+
+.exam-option input[type="radio"] {
+  accent-color: #004aad;
+  transform: scale(1.2);
+}
+
+.exam-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #003b8b;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+.btn-finish {
+  background-color: #007bff;
+}
+
+.btn-finish:hover {
+  background-color: #0069d9;
+}
+
+.respuesta{
+  color: black;
+}
+
+
+@media (max-width: 800px) {
+  .final-exam-container {
+    padding: 1rem;
+  }
+
+  .exam-title {
+    font-size: 1.5rem;
+  }
+
+  .exam-question {
+    font-size: 1rem;
+  }
+}

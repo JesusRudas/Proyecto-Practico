@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Señal de advertencia">
+  <polygon points="32 6 58 54 6 54" fill="#f4a300" stroke="#333" stroke-width="3"></polygon>
+  <line x1="32" y1="20" x2="32" y2="38" stroke="#333" stroke-width="4" stroke-linecap="round"></line>
+  <circle cx="32" cy="46" r="3" fill="#333"></circle>
+</svg>

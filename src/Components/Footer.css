@@ -1,0 +1,30 @@
+.footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 1.2rem 0;
+  margin-top: 2rem;
+}
+
+.footer-contenido{
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.footer-links a {
+  color: #90e0ef;
+  text-decoration: none;
+  margin: 0 0.3rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+  .footer {
+    font-size: 0.9rem;
+    padding: 1rem;
+  }
+}

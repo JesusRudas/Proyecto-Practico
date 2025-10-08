@@ -1,0 +1,117 @@
+.modulo-detalles {
+  background: #fff;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  color: #222;
+  line-height: 1.6;
+}
+
+.modulo-detalles h2 {
+  color: #1e3a8a;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #1e3a8a;
+  padding-bottom: 8px;
+}
+
+.modulo-section {
+  margin-bottom: 25px;
+}
+
+.modulo-section h3 {
+  color: #003366;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  border-left: 4px solid #0070d1;
+  padding-left: 8px;
+}
+
+.modulo-list {
+  list-style: disc;
+  margin-left: 20px;
+  color: #333;
+}
+
+.envolver-video {
+  display: flex;
+  justify-content: center;
+  margin: 60px 0;
+  
+}
+
+.envolver-video iframe {
+  width: 560px;
+  height: 315px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.modulo-lecciones {
+  list-style: none;
+  padding: 0;
+}
+
+.modulo-lecciones li {
+  margin: 10px 0;
+}
+
+.leccion-link {
+  text-decoration: none;
+  color: #0070d1;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.leccion-link:hover {
+  color: #004b8d;
+  text-decoration: underline;
+}
+
+.modulo-cta {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.btn-primary {
+  background: #1e3a8a;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition:  0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #142d66;
+}
+
+@media (max-width: 800px) {
+  .modulo-detalles {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .modulo-detalles h2 {
+    font-size: 1.4rem;
+  }
+
+  .modulo-section h3 {
+    font-size: 1.1rem;
+  }
+
+  .btn-primary {
+    display: block;
+    width: 100%;
+  }
+
+  .envolver-video iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
